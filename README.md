@@ -70,7 +70,7 @@
 <ul style="margin-top: 20px;">
   <li><strong>開課單位</strong>：國立臺北科技大學 互動設計系 (IxD, NTUT)</li>
   <li><strong>指導老師</strong>：韓秉軒 副教授、潘則佑 助理教授</li>
-  <li><strong>助教團隊</strong>：賴彥華、周冠諭、陳建佑、莊惟喆、孔奕寧</li>
+  <li><strong>助教團隊</strong>：賴彥華、周冠諭、陳建佑、莊惟喆、孔奕寧、阿諾、孟偉、潔昕、峻彣、威德</li>
 </ul>
 ---
 
